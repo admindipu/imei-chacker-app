@@ -1,0 +1,6 @@
+{
+  "name": "Mobi World",
+  "description": "Official warranty, IMEI & serial number checker and service status portal for Mobi World (Plassey Branch).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

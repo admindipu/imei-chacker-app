@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Mobi World</string>
+    <string name="branch_label">Plassey Branch</string>
+    <string name="tagline">Official Warranty &amp; Service Desk</string>
+    <string name="step_brand">1. Brand</string>
+    <string name="step_model">2. Model</string>
+    <string name="step_imei">3. IMEI / SN</string>
+    <string name="step_check">4. Official Check</string>
+    <string name="scan_imei_action">Scan Barcode / Text</string>
+    <string name="check_status_action">Check Service Status Instantly</string>
+    <string name="ai_advisor_title">Mobi World Deep Tech AI</string>
+    <string name="camera_permission_rationale">Camera access is required to scan the phone box barcode or *#06# screen for IMEI and Serial Numbers.</string>
+</resources>
